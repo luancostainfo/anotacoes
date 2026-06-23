@@ -1,0 +1,12 @@
+- Docker possui a Docker Inc. com foco total no aprimoramento do Docker CE e Docker Desktop.
+- Docker Inc a cada dia constroi um ecossistema em volta do Docker e no mundo dos containers para facilitar a vida do desenvolvedor, comprando empresas e projetos.
+- A Docker Inc não está interessada apenas em rodar seu container. Ele está interessada em fazer com que você gerencie tudo que está em volta de um container. Por exemplo, a Docker Inc comprou a empresa que criou o TestContainers.
+	- Docker Desktop - Forma de executar docker de forma facilitada.
+	- Docker Hub - Local onde as imagens são armazenadas e podem ser baixadas. 
+	- Docker Build Cloud - Empacotamento (build) de aplicações
+	- Docker Scout - Utilizado para segurança do container.
+	- Docker AI 
+	- InfoSiftr - Docker Hub / Docker Verified Publisher
+	- Tilt - Gerenciamento de ambientes para desenvolvimento de aplicações / Microserviços que rodam em Kubernetes.
+	- AtomicJar - TestContainrs / Cloud / Testcontainers Desktop
+	- Mutagen.io - Synchronized files shares

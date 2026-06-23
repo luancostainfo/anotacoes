@@ -1,0 +1,12 @@
+- Criação de AuthenticationController com path /auth
+- Injeção de userService
+- Criação de DTO de entrada no pacote DTOs
+	- Quase todos os atributos do modelo de persistencia
+	- Porém com o atributo oldPassword e sem os enums e atributos de datas
+- Criação do método registerUser que recebe o DTO e está mapeado para signup
+- Utilização do BeanUtils para copiar valores do DTO para o modelo
+	- setamos hardcoded os enums para ACTIVE e STUDENT
+- Criação de regra para verificar se já existe algum usuário com mesmo userName ou Email
+	- existsByUserName
+	- existsByEmail
+- Aprendi uma função nova do Postman - View Documentation

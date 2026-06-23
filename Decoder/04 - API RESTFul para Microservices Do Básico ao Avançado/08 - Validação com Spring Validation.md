@@ -1,0 +1,6 @@
+- Adicionar dependência do spring-validation no pom.xml
+- @NotBlank
+- @Email
+- @Size
+- Como estamos usando JsonView fizemos uso do atributo groups para informar em qual view a validação deveria ser utilizada.
+- Além disso vimos também a anotação @Validated no controller

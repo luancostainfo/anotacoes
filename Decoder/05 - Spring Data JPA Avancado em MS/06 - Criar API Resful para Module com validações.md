@@ -1,0 +1,2 @@
+- CRUD para Module
+- No curso foi utilizado de subrecursos para definir os endpoints - courses/{id}/modules

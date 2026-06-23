@@ -1,0 +1,14 @@
+- O usuário pode ser atualizados de tres formas
+	- Dados do usuário
+	- Atualizar a imagem
+	- Atualizar a senha
+- Cada um vai ter um DTO ou um DTO único utilizando JsonView
+- Na aula foram criadas 4 views
+	- RegistrationPost
+	- UserPut
+	- ImagePut
+	- PasswordPut
+- Paths
+	- users/id para atualizacao geral
+	- users/id/password para atualizar a senha
+	-  users/id/imageProfile para atualizar a imagem

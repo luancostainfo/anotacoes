@@ -1,0 +1,2 @@
+- Realizamos o mapeamento bidirecional entre Course -> Module e Module -> Lesson
+- Um curso tem vários módulos e um módulos pode ter várias aulas.
